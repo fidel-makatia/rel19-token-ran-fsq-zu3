@@ -1,0 +1,6 @@
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT/S1_PreScale16 --> S1_PreScale16
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT/S2_Mul128 --> S2_Mul128
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT/S3_TreeAdd16 --> S3_TreeAdd16
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT/S4_BiasClamp8 --> S4_BiasClamp8
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT/S5_FSQ20_Pack --> S5_FSQ20_Pack
+rel19_fsq20_tokenizer_core/FSQ_TOKENIZER_DUT --> FSQ_TOKENIZER_DUT

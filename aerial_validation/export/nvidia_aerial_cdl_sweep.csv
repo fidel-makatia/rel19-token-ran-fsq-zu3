@@ -1,0 +1,6 @@
+snr_db,metric,baseline_value,proposed_fpga_value
+10.0,Post-ZF MU-MIMO SINR_dB (higher better),2.2457,15.0619
+14.0,Post-ZF MU-MIMO SINR_dB (higher better),2.662,17.9178
+18.0,Post-ZF MU-MIMO SINR_dB (higher better),2.7867,20.0348
+22.0,Post-ZF MU-MIMO SINR_dB (higher better),2.8429,21.3349
+26.0,Post-ZF MU-MIMO SINR_dB (higher better),2.8547,22.0113

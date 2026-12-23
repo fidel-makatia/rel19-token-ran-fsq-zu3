@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-ran-fsq"
+version = "1.0.0"
+description = "3GPP Rel-19 Two-Sided Neural CSI & Split-7.2x Fronthaul Finite-Scalar-Quantized (FSQ) Tokenizer on Live Zynq UltraScale+ FPGA & NVIDIA Sionna/Aerial ONNX GPU Decoder"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Fidel Makatia", email = "fidelmakatia@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "torch>=2.2",
+    "h5py>=3.10",
+    "onnxruntime>=1.17",
+    "matplotlib>=3.8",
+    "Pillow>=10.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

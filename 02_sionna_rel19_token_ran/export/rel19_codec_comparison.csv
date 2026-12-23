@@ -1,0 +1,6 @@
+scheme,bits_per_prb,reduction_vs_bfp9_pct,codebook_bram_kb,sgcs,nmse_db,sinr_30db_256qam,bler_30db_256qam
+O-RAN Split-7.2x BFP9,224,0.0,0.0,0.99999,-49.81,29.38,0.0
+3GPP Rel-18 Type-I DFT,20,91.07,1.0,0.71654,-5.53,10.73,0.9
+3GPP Type-II LC (L=2),48,78.57,1.0,0.89785,-9.81,15.53,0.625
+Learned VQ-VAE (2x256),20,91.07,8.0,0.70177,-4.56,11.34,1.0
+Token-RAN FSQ-20b (FPGA Q2.13),20,91.07,0.0,0.95604,-12.85,21.83,0.00278

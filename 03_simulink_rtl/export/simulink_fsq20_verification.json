@@ -1,0 +1,16 @@
+{
+  "simulink_model": "rel19_fsq20_tokenizer_core.slx",
+  "top_rtl_module": "FSQ_TOKENIZER_DUT",
+  "generated_verilog_files": 6,
+  "pipeline_latency_cycles": 5,
+  "initiation_interval_clocks": 1,
+  "algorithmic_16x16_multipliers": 144,
+  "hardware_dividers": 0,
+  "codebook_brams": 0,
+  "total_prbs_verified": 512,
+  "total_int16_words_verified": 4096,
+  "unique_20bit_tokens_frame0": 276,
+  "bit_exact_mismatches_vs_python": 0,
+  "max_abs_lsb_diff": 0,
+  "simulink_output_crc32_hex": "0xCB7F83A4"
+}

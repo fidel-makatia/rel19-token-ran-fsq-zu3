@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Heavy local FPGA, Simulink, and temporary video artifacts (purged locally after verification)
+*.bit
+*.bin
+!02_sionna_rel19_token_ran/export/*.bin
+*.xsa
+*.slx
+*.slxc
+slprj/
+03_simulink_rtl/hdlsrc/*/_htmllib/
+03_simulink_rtl/hdlsrc/*/html/
+03_simulink_rtl/hdlsrc/*/gm_*.slx
+03_simulink_rtl/hdlsrc/*/*.html
+03_simulink_rtl/hdlsrc/*/*.mat
+03_simulink_rtl/hdlsrc/*/hcv/
+batch.log
+docs/figures/raw_*.png
+*.mp4
+*.gif
